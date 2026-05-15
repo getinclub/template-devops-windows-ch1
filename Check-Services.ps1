@@ -1,2 +1,3 @@
-# TODO: implement service checks and logging
-Write-Output "TODO: implement Check-Services.ps1"
+# TODO: implement per README — check services and write log file
+$ErrorActionPreference = "Stop"
+throw "Not implemented: complete Check-Services.ps1"
